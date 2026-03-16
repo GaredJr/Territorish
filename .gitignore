@@ -1,0 +1,11 @@
+node_modules
+dist
+.turbo
+.DS_Store
+.env
+.env.*
+coverage
+playwright-report
+test-results
+*.log
+pnpm-lock.yaml
